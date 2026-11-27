@@ -46,8 +46,8 @@ void draw() {
   text("Digital Detours", width / 2, 38);
 
   textSize(14);
-  text("Each circle represents one phone-use observation",
-       width / 2, 65);
+  text("Each shape represents one phone-use observation",
+      width / 2, 65);
 
   fill(220, 65, 65);
   ellipse(320, 93, 14, 14);
@@ -58,6 +58,19 @@ void draw() {
   ellipse(480, 93, 14, 14);
   fill(0);
   text("No detour", 558, 98);
+  fill(100);
+noStroke();
+
+  ellipse(120, 122, 14, 14);
+  rectMode(CENTER);
+  rect(370, 122, 14, 14);
+  triangle(620, 115, 613, 129, 627, 129);
+
+  fill(0);
+  textSize(12);
+  text("Entertainment", 185, 126);
+  text("Information", 425, 126);
+  text("Communication", 690, 126);
 
   for (int i = 0; i < sessions.length; i++) {
     float x = 45 + (i % 10) * 90;
