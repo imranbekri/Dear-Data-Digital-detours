@@ -82,4 +82,4 @@ id,day,period,intended,ended,detour,minutes,completed,provenance,start_app,end_a
 81,28,AM,communication,communication,no,90,unknown,recalled,Snapchat,Snapchat,0
 82,28,EVE,entertainment,entertainment,no,90,unknown,recalled,Spotify,Spotify,0
 83,28,PM,communication,communication,no,120,unknown,recalled,Gmail,Gmail,0
-84,29,unknown,information,information,no,120,unknown,recalled,GitHub,GitHub,0
+84,29,PM,information,information,no,120,unknown,recalled,GitHub,GitHub,0
