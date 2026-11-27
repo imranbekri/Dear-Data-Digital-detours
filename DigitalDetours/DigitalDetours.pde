@@ -71,6 +71,31 @@ noStroke();
   text("Entertainment", 185, 126);
   text("Information", 425, 126);
   text("Communication", 690, 126);
+  
+  int detourCount = 0;
+int totalMinutes = 0;
+
+for (int i = 0; i < sessions.length; i++) {
+  totalMinutes += sessions[i].minutes;
+
+  if (sessions[i].detour.equals("yes")) {
+    detourCount++;
+  }
+}
+
+  fill(240);
+  noStroke();
+  rectMode(CORNER);
+  rect(20, 650, 860, 45, 10);
+
+  fill(0);
+  textAlign(CENTER);
+  textSize(14);
+
+  text("Observations: " + sessions.length, 130, 677);
+  text("Detours: " + detourCount, 330, 677);
+  text("No detours: " + (sessions.length - detourCount), 530, 677);
+  text("Total minutes: " + totalMinutes, 750, 677);
 
   for (int i = 0; i < sessions.length; i++) {
     float x = 45 + (i % 10) * 90;
