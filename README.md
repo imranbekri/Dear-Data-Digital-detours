@@ -43,19 +43,39 @@ Each observation contains 12 fields:
 
 ## Processing Visualisation
 
-The project uses Processing in Java mode to read the CSV file and display the observations visually.
-
-Each phone-use session is represented by a circle.
+The sketch uses Processing (Java mode) to load the local CSV and represent each phone-use observation as a single shape. The observations are displayed in ID order, in a ten-column grid designed to accommodate 100 sessions.
 
 ### Visual Design
 
-- **Red circles** represent sessions where a detour occurred.
-- **Green circles** represent sessions without a detour.
-- **Circle size** represents the duration of the phone-use session.
-- **Labels** identify individual observations and their durations.
-- Circles are arranged in rows of six to make comparisons easier.
+| Visual property | Meaning |
+|---|---|
+| Circle | Entertainment |
+| Square | Information |
+| Triangle | Communication |
+| Red | Session with a detour |
+| Green | Session without a detour |
+| Shape size | Session duration, scaled and constrained to 8–25 pixels |
+| ID label | Unique observation number |
 
-This allows me to compare sessions visually and identify patterns in phone use and distraction.
+The activity category represents the original intended purpose of each session. The two-part legend explains the colours and shapes. The statistics panel at the bottom automatically calculates the observation count, detour count, non-detour count and total session minutes from the loaded data.
+
+### Object-Oriented Coding
+
+- The custom `PhoneSession` class stores the observation ID, duration, starting app, ending app, detour status and intended category.
+- Its constructor initialises the fields for each session.
+- In `setup()`, the sketch loads the CSV, creates one object per observation and stores the objects in a `PhoneSession[]` array.
+- In `draw()`, a loop calls each object's `display(x, y)` method to render its shape and ID label.
+- The `getCircleSize()` method calculates the size based on duration.
+- Missing data files and missing sequential observation IDs are checked before drawing.
+
+### Creative Development — SCAMPER
+
+- **Substitute:** Replace identical circles with distinct geometric shapes to distinguish activity categories.
+- **Combine:** Combine shape, colour and size to encode several variables in one symbol, and combine individual observations with an overall statistics panel.
+- **Modify:** Vary symbol size according to session duration.
+- **Rearrange:** Organise observations into ten columns in ID order, allowing up to 100 sessions to be compared in a consistent layout.
+
+These choices help reveal patterns while keeping individual observations identifiable.
 
 ## Project Structure
 
@@ -80,12 +100,15 @@ The sketch reads the CSV using Processing's `loadTable()` function.
 
 ## Development Progress
 
-So far, I have:
+- Collected and organised 84 individual phone-use observations across 29 numbered collection days.
+- Built a 12-field CSV dataset and stored the project on GitHub.
+- Implemented the `PhoneSession` class, constructor, object array and display method.
+- Added category-specific shapes, detour colours, duration-based sizing and observation labels.
+- Added a colour and shape legend and a dynamically calculated statistics panel.
 
-- Collected and organised 84 individual phone-use observations.
-- Created a CSV dataset containing 12 fields.
-- Stored my project on GitHub.
-- Developed a Processing sketch that reads external CSV data.
-- Used colours and circle sizes to represent different aspects of the data.
-- Created a custom Java method that returns a value.
-- Worked on improving the visual layout as the dataset grows.
+### Remaining Work
+
+- Collect 16 additional observations to reach 100.
+- Test and refine the final 100-observation visualisation.
+- Prepare the SCAMPER explanation and individual demonstration.
+- Submit the final sketch on Moodle.
