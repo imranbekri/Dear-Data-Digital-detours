@@ -15,7 +15,7 @@ I record individual phone-use sessions based on my actual phone activity.
 **Current progress:**
 - **84 individual observations** recorded (observed and recalled)
 - **29 numbered collection days** recorded for observations 1–84
-- Observations 63–84 are recalled sessions from 19–26 November 2026. Exact times of day and task completion status were not supplied and are marked `unknown`.
+- Observations 63–84 are recalled sessions from 19–26 November 2026. Times of day are recorded from recall. Task completion status was not supplied and is marked `unknown`.
 - Part 1 target of 25 observations achieved
 - Final project target: 100 observations
 
