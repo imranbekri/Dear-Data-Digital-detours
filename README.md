@@ -13,8 +13,9 @@ The aim is to turn these everyday observations into a visual representation usin
 I record individual phone-use sessions based on my actual phone activity.
 
 **Current progress:**
-- **62 genuine individual observations** collected
-- **21 collection days** represented in the main dataset
+- **84 individual observations** recorded (observed and recalled)
+- **21 numbered collection days** recorded for observations 1–62
+- Observations 63–84 are recalled sessions; exact collection days, times of day and detour durations where applicable were not supplied. Missing values are left blank or marked `unknown`.
 - Part 1 target of 25 observations achieved
 - Final project target: 100 observations
 
@@ -28,7 +29,7 @@ Each observation contains 12 fields:
 |---|---|
 | `id` | Unique observation number |
 | `day` | Numbered day of data collection |
-| `period` | Time of day: AM, PM or EVE |
+| `period` | Time of day: AM, PM, EVE or unknown |
 | `intended` | Original purpose of using my phone |
 | `ended` | Category of activity at the end of the session |
 | `detour` | Whether a distraction occurred (yes/no) |
@@ -81,7 +82,7 @@ The sketch reads the CSV using Processing's `loadTable()` function.
 
 So far, I have:
 
-- Collected and organised 62 genuine individual phone-use observations.
+- Collected and organised 84 individual phone-use observations.
 - Created a CSV dataset containing 12 fields.
 - Stored my project on GitHub.
 - Developed a Processing sketch that reads external CSV data.
