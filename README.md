@@ -13,8 +13,8 @@ The aim is to turn these everyday observations into a visual representation usin
 I record individual phone-use sessions based on my actual phone activity.
 
 **Current progress:**
-- **84 individual observations** recorded (observed)
-- **29 numbered collection days** recorded for observations 1–84
+- **90 individual observations** recorded (observed)
+- **31 numbered collection days** recorded for observations 1–90
 - Observations 63–84 cover 19–26 November 2026. The provenance field reflects my confirmation that the sessions were directly observed; session details and completion status were confirmed retrospectively.
 - Part 1 target of 25 observations achieved
 - Final project target: 100 observations
@@ -100,7 +100,7 @@ The sketch reads the CSV using Processing's `loadTable()` function.
 
 ## Development Progress
 
-- Collected and organised 84 individual phone-use observations across 29 numbered collection days.
+- Collected and organised 90 individual phone-use observations across 31 numbered collection days.
 - Built a 12-field CSV dataset and stored the project on GitHub.
 - Implemented the `PhoneSession` class, constructor, object array and display method.
 - Added category-specific shapes, detour colours, duration-based sizing and observation labels.
@@ -108,7 +108,7 @@ The sketch reads the CSV using Processing's `loadTable()` function.
 
 ### Remaining Work
 
-- Collect 16 additional observations to reach 100.
+- Collect 10 additional observations to reach 100.
 - Test and refine the final 100-observation visualisation.
 - Prepare the SCAMPER explanation and individual demonstration.
 - Submit the final sketch on Moodle.
