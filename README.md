@@ -15,7 +15,6 @@ I record individual phone-use sessions based on my actual phone activity.
 **Current progress:**
 - **90 individual observations** recorded (observed)
 - **31 numbered collection days** recorded for observations 1–90
-- Observations 63–84 cover 19–26 November 2026. The provenance field reflects my confirmation that the sessions were directly observed; session details and completion status were confirmed retrospectively.
 - Part 1 target of 25 observations achieved
 - Final project target: 100 observations
 
@@ -88,15 +87,6 @@ DigitalDetours/
 
 The `.pde` file contains the Processing sketch, while the `.csv` file contains my collected observations.
 
-## How to Run
-
-1. Download or clone this GitHub repository.
-2. Open `DigitalDetours/DigitalDetours.pde` in Processing.
-3. Make sure Processing is set to **Java mode**.
-4. Check that `observations.csv` is inside the sketch's `data` folder.
-5. Press **Run** to launch the visualisation.
-
-The sketch reads the CSV using Processing's `loadTable()` function.
 
 ## Development Progress
 
