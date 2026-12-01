@@ -13,10 +13,10 @@ The aim is to turn these everyday observations into a visual representation usin
 I record individual phone-use sessions based on my actual phone activity.
 
 **Current progress:**
-- **95 individual observations** recorded (observed)
-- **32 numbered collection days** recorded for observations 1–95
+- **100 individual observations** recorded (observed)
+- **33 numbered collection days** recorded for observations 1–100
 - Part 1 target of 25 observations achieved
-- Final project target: 100 observations
+- Final project target of 100 observations achieved
 
 My data is stored in `DigitalDetours/data/observations.csv`.
 
@@ -90,7 +90,7 @@ The `.pde` file contains the Processing sketch, while the `.csv` file contains m
 
 ## Development Progress
 
-- Collected and organised 95 individual phone-use observations across 32 numbered collection days.
+- Collected and organised 100 individual phone-use observations across 33 numbered collection days.
 - Built a 12-field CSV dataset and stored the project on GitHub.
 - Implemented the `PhoneSession` class, constructor, object array and display method.
 - Added category-specific shapes, detour colours, duration-based sizing and observation labels.
@@ -98,7 +98,6 @@ The `.pde` file contains the Processing sketch, while the `.csv` file contains m
 
 ### Remaining Work
 
-- Collect 5 additional observations to reach 100.
 - Test and refine the final 100-observation visualisation.
 - Prepare the SCAMPER explanation and individual demonstration.
 - Submit the final sketch on Moodle.
