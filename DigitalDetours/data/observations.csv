@@ -94,3 +94,8 @@ id,day,period,intended,ended,detour,minutes,completed,provenance,start_app,end_a
 93,32,PM,information,information,no,90,yes,observed,GitHub,GitHub,0
 94,32,PM,entertainment,entertainment,no,60,yes,observed,Instagram,Instagram,0
 95,32,AM,communication,communication,no,5,yes,observed,Outlook,Outlook,0
+96,33,AM,information,information,no,30,yes,observed,GitHub,GitHub,0
+97,33,AM,entertainment,entertainment,no,30,yes,observed,YouTube,YouTube,0
+98,33,PM,entertainment,entertainment,no,60,yes,observed,TikTok,TikTok,0
+99,33,PM,communication,communication,no,10,yes,observed,Outlook,Outlook,0
+100,33,PM,communication,communication,no,10,yes,observed,Gmail,Gmail,0
