@@ -95,9 +95,3 @@ The `.pde` file contains the Processing sketch, while the `.csv` file contains m
 - Implemented the `PhoneSession` class, constructor, object array and display method.
 - Added category-specific shapes, detour colours, duration-based sizing and observation labels.
 - Added a colour and shape legend and a dynamically calculated statistics panel.
-
-### Remaining Work
-
-- Test and refine the final 100-observation visualisation.
-- Prepare the SCAMPER explanation and individual demonstration.
-- Submit the final sketch on Moodle.
