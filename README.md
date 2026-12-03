@@ -53,10 +53,10 @@ The sketch uses Processing (Java mode) to load the local CSV and represent each 
 | Triangle | Communication |
 | Red | Session with a detour |
 | Green | Session without a detour |
-| Shape size | Session duration, scaled and constrained to 8–25 pixels |
+| Shape size | Session duration, mapped linearly from 0–120 minutes to 8–25 pixels |
 | ID label | Unique observation number |
 
-The activity category represents the original intended purpose of each session. The two-part legend explains the colours and shapes. The statistics panel at the bottom automatically calculates the observation count, detour count, non-detour count and total session minutes from the loaded data.
+The activity category represents the original intended purpose of each session. The three-part legend explains detour colours, activity shapes and duration sizes using 10-, 60- and 120-minute examples. The statistics panel at the bottom automatically calculates the observation count, detour count, non-detour count and total session minutes from the loaded data.
 
 ### Object-Oriented Coding
 
@@ -94,4 +94,4 @@ The `.pde` file contains the Processing sketch, while the `.csv` file contains m
 - Built a 12-field CSV dataset and stored the project on GitHub.
 - Implemented the `PhoneSession` class, constructor, object array and display method.
 - Added category-specific shapes, detour colours, duration-based sizing and observation labels.
-- Added a colour and shape legend and a dynamically calculated statistics panel.
+- Added colour, shape and duration legends and a dynamically calculated statistics panel.
